@@ -1,3 +1,4 @@
+az_devops_workitem.sh
 bash_execute_command.sh
 bash_execute_nodejs.sh
 bash_execute_script.sh
